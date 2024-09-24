@@ -1,0 +1,5 @@
+transformers==4.37.0
+torch==2.4.0
+torch-npu==2.4.0rc1
+accelerate==0.27.2
+diffusers
